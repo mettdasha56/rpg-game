@@ -1,1 +1,22 @@
+name: Проверка домашней работы
 
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Установить зависимости
+        run: npm install --no-audit --no-fund
+      - name: Проверить стиль кода
+        run: npm run lint
+      - name: Собрать проект Babel
+        run: npm run build
+      - name: Проверить результат сборки
+        run: test -f dist/index.js
