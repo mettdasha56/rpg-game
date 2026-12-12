@@ -1,22 +1,24 @@
-name: Проверка домашней работы
+name: Проверка webpack и ESLint
 
 on:
   push:
   workflow_dispatch:
 
 jobs:
-  verify:
+  check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Получить код
+        uses: actions/checkout@v4
+      - name: Установить Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Установить зависимости
         run: npm install --no-audit --no-fund
-      - name: Проверить стиль кода
+      - name: Проверить стиль
         run: npm run lint
-      - name: Собрать проект Babel
+      - name: Собрать webpack
         run: npm run build
       - name: Проверить результат сборки
-        run: test -f dist/index.js
+        run: test -f dist/index.html && test -f dist/bundle.js && test -f dist/style.css
