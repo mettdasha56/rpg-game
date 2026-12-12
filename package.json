@@ -1,0 +1,33 @@
+{
+  "name": "rpg-game",
+  "version": "1.0.0",
+  "description": "Учебный проект RPG-игры с Babel и ESLint",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel src -d dist",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mettdasha56/rpg-game.git"
+  },
+  "keywords": [
+    "rpg",
+    "game",
+    "babel",
+    "eslint"
+  ],
+  "author": "mettdasha56",
+  "license": "ISC",
+  "dependencies": {
+    "core-js": "^3.0.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.24.0",
+    "@babel/core": "^7.24.0",
+    "@babel/preset-env": "^7.24.0",
+    "eslint": "^8.57.1",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.30.0"
+  }
+}
