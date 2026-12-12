@@ -1,14 +1,26 @@
 {
   "root": true,
+  "env": {
+    "browser": true,
+    "es2021": true,
+    "node": true
+  },
   "extends": [
     "airbnb-base"
   ],
-  "env": {
-    "node": true,
-    "es2021": true
-  },
   "parserOptions": {
     "ecmaVersion": 2022,
     "sourceType": "module"
+  },
+  "rules": {
+    "no-extraneous-class": "off",
+    "import/no-extraneous-dependencies": [
+      "error",
+      {
+        "devDependencies": [
+          "webpack.config.js"
+        ]
+      }
+    ]
   }
 }
