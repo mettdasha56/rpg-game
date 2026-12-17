@@ -5,7 +5,7 @@ import Dwart from './characters/Dwart';
 import Crossbowman from './characters/Crossbowman';
 import Demourge from './characters/Demourge';
 
-export function play() {
+export default function play() {
   const characters = [
     new Warrior(),
     new Archer(),
