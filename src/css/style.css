@@ -1,1 +1,28 @@
-body { color: #999; }
+body {
+  color: #999;
+  background: #141721;
+  font-family: Arial, sans-serif;
+  padding: 3rem;
+}
+
+main {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #fff;
+}
+
+#game-status {
+  padding: 1.5rem;
+  color: #dcf4ce;
+  background: #293341;
+  border-radius: 12px;
+  font-size: 1.25rem;
+}
+
+#battle-events {
+  color: #ddd;
+  line-height: 1.6;
+}

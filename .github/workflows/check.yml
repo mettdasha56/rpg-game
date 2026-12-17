@@ -20,5 +20,7 @@ jobs:
         run: npm run lint
       - name: Собрать webpack
         run: npm run build
+      - name: Запустить тесты Jest
+        run: npm test
       - name: Проверить результат сборки
         run: test -f dist/index.html && test -f dist/bundle.js && test -f dist/style.css

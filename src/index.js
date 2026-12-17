@@ -1,4 +1,4 @@
 import './css/style.css';
-import play from './js/game';
+import { play } from './js/game';
 
 play();

@@ -2,13 +2,14 @@
   "name": "rpg-game",
   "version": "1.0.0",
   "private": true,
-  "description": "RPG: modular project with Webpack, Babel and ESLint",
+  "description": "Итоговый проект: RPG-персонажи и поединки (Webpack, Babel, ESLint, Jest)",
   "main": "src/index.js",
   "scripts": {
     "build": "webpack --mode production",
     "start": "npm run build && http-server dist -p 8080 -c-1",
     "lint": "eslint src webpack.config.js",
-    "check": "npm run lint && npm run build"
+    "check": "npm run lint && npm run build && npm test",
+    "test": "jest --coverage --runInBand"
   },
   "author": "student",
   "license": "ISC",
@@ -27,6 +28,21 @@
     "http-server": "^14.1.1",
     "mini-css-extract-plugin": "^2.9.4",
     "webpack": "^5.99.0",
-    "webpack-cli": "^6.0.0"
+    "webpack-cli": "^6.0.0",
+    "jest": "^29.7.0",
+    "babel-jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/js/characters/**/*.js",
+      "src/js/weapons/**/*.js",
+      "src/js/game.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "lines": 70
+      }
+    }
   }
 }
