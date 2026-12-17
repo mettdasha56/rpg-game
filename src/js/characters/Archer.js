@@ -19,7 +19,7 @@ export default class Archer extends Player {
       return 0;
     }
 
-    return (this.attack + this.weapon.getDamage())
-      * this.getLuck() * distance / this.weapon.range;
+    return ((this.attack + this.weapon.getDamage()) * this.getLuck() * distance)
+      / this.weapon.range;
   }
 }

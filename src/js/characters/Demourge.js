@@ -22,7 +22,7 @@ export default class Demiurge extends Mage {
     }
 
     const luck = this.getLuck();
-    const damage = (this.attack + this.weapon.getDamage()) * luck / distance;
+    const damage = ((this.attack + this.weapon.getDamage()) * luck) / distance;
     return this.magic > 0 && luck > 0.6 ? damage * 1.5 : damage;
   }
 }

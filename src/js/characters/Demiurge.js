@@ -1,1 +1,3 @@
-export { default } from './Demourge';
+import Demiurge from './Demourge';
+
+export default Demiurge;

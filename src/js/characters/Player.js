@@ -37,7 +37,7 @@ export default class Player {
       return 0;
     }
 
-    return (this.attack + this.weapon.getDamage()) * this.getLuck() / distance;
+    return ((this.attack + this.weapon.getDamage()) * this.getLuck()) / distance;
   }
 
   takeDamage(damage) {
